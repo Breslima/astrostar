@@ -1,0 +1,29 @@
+<header class="sticky top-0 z-50 bg-teal-400/90 backdrop-blur-sm shadow-md">
+  <div class="container mx-auto px-4 py-3 sm:py-4 relative flex items-center">
+    <!-- Left: logo linking to Home -->
+    <a href="/" class="logo text-white font-bold hover:text-yellow-300 transition-colors duration-200">
+      MySite
+    </a>
+
+    <!-- Center: visually centered title always non-interactive so it won't block link hovers -->
+    <h1 class="font-extrabold text-2xl sm:text-3xl absolute inset-x-0 text-center text-yellow-300 transition-colors duration-200 pointer-events-none hidden sm:block">
+      Astro with Starwind
+    </h1>
+
+    <!-- Right: navigation -->
+    <nav class="ml-auto" role="navigation" aria-label="Main">
+      <ul class="flex gap-4 sm:gap-6 list-none m-0 p-0">
+        <li>
+          <a href="/" class="text-white hover:text-yellow-300 transition-colors duration-200 px-2 py-1">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="/portfolio" class="text-white hover:text-yellow-300 transition-colors duration-200 px-2 py-1">
+            Portfolio
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

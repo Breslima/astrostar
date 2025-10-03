@@ -1,5 +1,11 @@
 ---
 
+import ProjectCard from '@/components/ProjectCard.astro';
+import '../styles/starwind.css';
+import { Button } from "@/components/starwind/button";
+import Navbar from '@/components/Navbar.astro';
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/starwind/card";
+
 ---
 
 <html lang="en">
@@ -8,9 +14,23 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Astro Star</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<Navbar /> 
+		<h1 class="font-extrabold text-3xl">Astro with Starwind</h1>
+		
+		
+		<Button href="#link">Button</Button>
+		<div class="mt-4 p-4 border border-blue-500 text-blue-500 rounded-lg py-10">
+			This is a blue bordered box. It has a 'class' to assign styles.
+		</div>
+		<div class="grid grid-cols-1 md:grid-cols-3">
+			<ProjectCard title="Project 1" desc="Full Website" butonText="First"/>	
+			<ProjectCard title="Project 2" desc="Commerce Website" butonText="Second"/>
+			<ProjectCard title="Project 3" desc="An App" butonText="Third"/>	
+		</div>
+	
+		
 	</body>
 </html>
